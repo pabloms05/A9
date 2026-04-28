@@ -5,12 +5,14 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Proyecto Base - Tabla de Elementos</title>
 	<link rel="stylesheet" href="index.css">
+	<!-- DataTables CSS CDN -->
+	<link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css">
 </head>
 <body>
 	<main>
 		<h1>Listado de Elementos</h1>
 
-		<table>
+		<table id="tablaElementos" border="1" cellpadding="8" cellspacing="0">
 			<thead>
 				<tr>
 					<th>ID</th>
@@ -47,5 +49,12 @@
 			</tbody>
 		</table>
 	</main>
+
+	<!-- jQuery CDN -->
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<!-- DataTables JS CDN -->
+	<script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+	<!-- Script local -->
+	<script src="index.js"></script>
 </body>
 </html>
